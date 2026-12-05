@@ -94,4 +94,5 @@ The STEP model can be used as a reference when designing a custom enclosure. Che
 Designed, hand-assembled and functionally tested by **Soundit**.
 
 [Soundit on Tindie](https://www.tindie.com/stores/soundit/)
+
 [Soundit on Lectronz](https://lectronz.com/stores/soundit/)
